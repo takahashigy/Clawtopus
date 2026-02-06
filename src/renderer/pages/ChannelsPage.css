@@ -1,0 +1,202 @@
+.channels-page {
+  padding: 24px;
+  max-width: 900px;
+}
+
+.channels-header {
+  margin-bottom: 24px;
+}
+
+.channels-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.channels-desc {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* 通道列表 */
+.channels-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 通道卡片 */
+.channel-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-normal);
+}
+
+.channel-card.enabled {
+  border-color: var(--border-glow);
+}
+
+.channel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.channel-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.channel-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.channel-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.channel-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.channel-status {
+  font-size: 12px;
+}
+
+.channel-status.status-connected {
+  color: var(--accent-green);
+}
+
+.channel-status.status-disconnected {
+  color: var(--text-muted);
+}
+
+.channel-status.status-error {
+  color: var(--accent-red);
+}
+
+.channel-status.status-unconfigured {
+  color: var(--text-muted);
+}
+
+/* 开关 */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  transition: 0.3s;
+  border-radius: 26px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 2px;
+  background-color: var(--text-muted);
+  transition: 0.3s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background: var(--gradient-primary);
+  border-color: transparent;
+}
+
+input:checked + .slider:before {
+  transform: translateX(22px);
+  background-color: white;
+}
+
+/* 通道内容 */
+.channel-body {
+  padding: 20px;
+}
+
+.channel-body .form-group {
+  margin-bottom: 16px;
+}
+
+.channel-body .form-group:last-of-type {
+  margin-bottom: 20px;
+}
+
+/* 配对提示 */
+.pairing-notice {
+  padding: 12px 16px;
+  background: rgba(234, 179, 8, 0.1);
+  border: 1px solid rgba(234, 179, 8, 0.3);
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: var(--accent-yellow);
+}
+
+/* 通道操作 */
+.channel-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.help-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.help-link:hover {
+  color: var(--accent-cyan);
+}
+
+/* 保存按钮 */
+.channels-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 24px;
+}
+
+.channels-actions .btn {
+  min-width: 140px;
+}

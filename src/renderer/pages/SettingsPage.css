@@ -1,0 +1,177 @@
+.settings-page {
+  padding: 24px;
+  max-width: 800px;
+}
+
+.settings-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.settings-section .section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.section-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.section-header-row .section-title {
+  margin-bottom: 0;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-row:last-child {
+  margin-bottom: 0;
+}
+
+.form-group.flex-1 {
+  flex: 1;
+}
+
+/* 模型选择 */
+.model-selection {
+  margin-bottom: 20px;
+}
+
+.model-toggle {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.toggle-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.toggle-option input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent-cyan);
+}
+
+.toggle-option input[type="radio"]:checked + span {
+  color: var(--text-primary);
+}
+
+/* 模型测试 */
+.model-test {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.test-result {
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+}
+
+.test-result.success {
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.test-result.error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.test-result-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.test-result.success .test-result-header {
+  color: var(--accent-green);
+}
+
+.test-result.error .test-result-header {
+  color: var(--accent-red);
+}
+
+.latency {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.test-reply {
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.reply-label {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.reply-text {
+  color: var(--text-secondary);
+}
+
+.test-error {
+  color: var(--accent-red);
+  font-size: 13px;
+}
+
+/* 保存按钮 */
+.settings-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 20px;
+}
+
+.settings-actions .btn {
+  min-width: 140px;
+}
+
+/* 空状态 */
+.empty-state-large {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: var(--text-muted);
+  font-size: 16px;
+}
+
+/* 模型来源提示 */
+.model-source-hint {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
+}
+
+.model-source-hint.success {
+  background: rgba(34, 197, 94, 0.1);
+  color: var(--accent-green);
+}
